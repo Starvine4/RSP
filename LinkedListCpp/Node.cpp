@@ -1,8 +1,10 @@
-#include "Node.h";
+#include "Node.h"
 
 Node::Node(int value)
 {
     _value = value;
+    _next = nullptr;
+    _prev = nullptr;
 }
 
 void Node::setNextNode(Node* next){
@@ -19,4 +21,8 @@ Node* Node::getNextNode(){
 
 Node* Node::getPrevNode(){
     return _prev;
+}
+
+int Node::getValue(){
+    return _value;
 }

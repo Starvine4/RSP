@@ -1,3 +1,4 @@
+#pragma once
 class Node
 {
 private:
@@ -10,4 +11,5 @@ public:
     void setNextNode(Node* next);
     Node* getPrevNode();
     Node* getNextNode();
+    int getValue();
 };
